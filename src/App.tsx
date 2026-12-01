@@ -26,7 +26,8 @@ const Budgets = lazy(() => import("./pages/Budgets"));
 const Debts = lazy(() => import("./pages/Debts"));
 const Rates = lazy(() => import("./pages/Rates"));
 const Statistics = lazy(() => import("./pages/Statistics"));
-const Savings = lazy(() => import("./pages/Savings"));
+const SavingsGoals = lazy(() => import("./pages/SavingsGoals"));
+const SavingsGoalDetail = lazy(() => import("./pages/SavingsGoalDetail"));
 const CalendarView = lazy(() => import("./pages/CalendarView"));
 const Subscriptions = lazy(() => import("./pages/Subscriptions"));
 const Profile = lazy(() => import("./pages/Profile"));
@@ -73,7 +74,9 @@ const App = () => (
                   <Route path="debts" element={<Debts />} />
                   <Route path="rates" element={<Rates />} />
                   <Route path="statistics" element={<Statistics />} />
-                  <Route path="savings" element={<Savings />} />
+                  <Route path="savings" element={<Navigate to="/savings-goals" replace />} />
+                  <Route path="savings-goals" element={<SavingsGoals />} />
+                  <Route path="savings-goals/:id" element={<SavingsGoalDetail />} />
                   <Route path="calendar" element={<CalendarView />} />
                   <Route path="profile" element={<Profile />} />
                 </Route>

@@ -23,7 +23,7 @@
     "debts": "Deudas",
     "rates": "Tasas",
     "statistics": "Estadísticas",
-    "savings": "Ahorros",
+    "savingsGoals": "Metas de ahorro",
     "calendar": "Calendario",
     "categories": "Categorías",
     "categoryGroups": "Grupos",
@@ -175,12 +175,6 @@
       "november": "Noviembre",
       "december": "Diciembre"
     }
-  },
-  "savings": {
-    "subtitle": "Tus cuentas de ahorro y metas, separadas del día a día.",
-    "newGoal": "Nueva meta de ahorro",
-    "totalLabel": "Total ahorrado (USD)",
-    "empty": "Todavía no tienes cuentas de ahorro. Crea una para empezar a trackear una meta."
   },
   "transactionsPage": {
     "title": "Transacciones",
@@ -753,6 +747,78 @@
       "income": "Ingresos",
       "expense": "Gastos",
       "period": "Período: {{period}}"
+    }
+  },
+  "savingsGoals": {
+    "title": "Metas de ahorro",
+    "subtitle": "Define cuánto quieres ahorrar y para cuándo; te decimos cuánto apartar en cada período.",
+    "newGoal": "Nueva meta",
+    "showArchived": "Mostrar archivadas",
+    "loadError": "No se pudieron cargar las metas",
+    "emptyTitle": "Sin metas de ahorro",
+    "emptyDescription": "Crea una meta para empezar a ahorrar con un plan.",
+    "notFound": "Meta no encontrada.",
+    "back": "Volver a metas",
+    "archive": "Archivar",
+    "unarchive": "Desarchivar",
+    "savedOf": "{{saved}} de {{target}}",
+    "nextContribution": "Próximo aporte: {{date}}",
+    "confirmDeleteTitle": "¿Eliminar meta?",
+    "confirmDeleteDescription": "Se eliminará \"{{name}}\" y todos sus aportes. Esta acción no se puede deshacer.",
+    "status": {
+      "completed": "Completada",
+      "on_track": "Al día",
+      "behind": "Atrasada",
+      "overdue": "Vencida"
+    },
+    "per": {
+      "weekly": "por semana",
+      "twice_monthly": "2 al mes",
+      "monthly": "por mes"
+    },
+    "frequency": {
+      "weekly": "1 a la semana",
+      "twice_monthly": "2 al mes",
+      "monthly": "1 al mes"
+    },
+    "form": {
+      "createTitle": "Nueva meta de ahorro",
+      "editTitle": "Editar meta de ahorro",
+      "description": "Monto objetivo, fecha límite y cada cuánto vas a aportar.",
+      "name": "Nombre",
+      "namePlaceholder": "Ej. Carro, viaje, fondo de emergencia",
+      "nameRequired": "El nombre es obligatorio.",
+      "targetAmount": "Monto objetivo",
+      "currency": "Moneda",
+      "amountRequired": "El monto debe ser mayor a cero.",
+      "frequency": "Frecuencia de aporte",
+      "targetDate": "Fecha objetivo",
+      "targetDateRequired": "La fecha objetivo es obligatoria.",
+      "startDate": "Fecha de inicio (opcional)",
+      "periodsLeft_one": "{{count}} aporte restante",
+      "periodsLeft_other": "{{count}} aportes restantes"
+    },
+    "contribution": {
+      "title": "Aportes",
+      "add": "Agregar aporte",
+      "amount": "Monto",
+      "date": "Fecha",
+      "note": "Nota (opcional)",
+      "empty": "Todavía no hay aportes.",
+      "delete": "Eliminar aporte",
+      "confirmDeleteTitle": "¿Eliminar aporte?",
+      "confirmDeleteDescription": "El monto se restará de lo ahorrado."
+    },
+    "toast": {
+      "created": "Meta creada",
+      "updated": "Meta actualizada",
+      "deleted": "Meta eliminada",
+      "saveError": "No se pudo guardar la meta",
+      "deleteError": "No se pudo eliminar la meta",
+      "contributionAdded": "Aporte registrado",
+      "contributionDeleted": "Aporte eliminado",
+      "contributionError": "No se pudo actualizar el aporte",
+      "retry": "Intenta nuevamente."
     }
   }
 }

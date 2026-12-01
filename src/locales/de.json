@@ -23,7 +23,7 @@
     "debts": "Schulden",
     "rates": "Wechselkurse",
     "statistics": "Statistiken",
-    "savings": "Ersparnisse",
+    "savingsGoals": "Sparziele",
     "calendar": "Kalender",
     "categories": "Kategorien",
     "categoryGroups": "Gruppen",
@@ -175,12 +175,6 @@
       "november": "November",
       "december": "Dezember"
     }
-  },
-  "savings": {
-    "subtitle": "Deine Sparkonten und Ziele, getrennt vom Alltag.",
-    "newGoal": "Neues Sparziel",
-    "totalLabel": "Gesamt gespart (USD)",
-    "empty": "Noch keine Sparkonten. Erstelle eins, um ein Ziel zu verfolgen."
   },
   "transactionsPage": {
     "title": "Transaktionen",
@@ -753,6 +747,78 @@
       "income": "Einnahmen",
       "expense": "Ausgaben",
       "period": "Zeitraum: {{period}}"
+    }
+  },
+  "savingsGoals": {
+    "title": "Sparziele",
+    "subtitle": "Lege fest, wie viel du bis wann sparen willst; wir sagen dir, wie viel du pro Zeitraum zurücklegen musst.",
+    "newGoal": "Neues Ziel",
+    "showArchived": "Archivierte anzeigen",
+    "loadError": "Ziele konnten nicht geladen werden",
+    "emptyTitle": "Keine Sparziele",
+    "emptyDescription": "Erstelle ein Ziel, um mit Plan zu sparen.",
+    "notFound": "Ziel nicht gefunden.",
+    "back": "Zurück zu den Zielen",
+    "archive": "Archivieren",
+    "unarchive": "Wiederherstellen",
+    "savedOf": "{{saved}} von {{target}}",
+    "nextContribution": "Nächste Einzahlung: {{date}}",
+    "confirmDeleteTitle": "Ziel löschen?",
+    "confirmDeleteDescription": "\"{{name}}\" und alle Einzahlungen werden gelöscht. Dies kann nicht rückgängig gemacht werden.",
+    "status": {
+      "completed": "Erreicht",
+      "on_track": "Im Plan",
+      "behind": "Im Rückstand",
+      "overdue": "Überfällig"
+    },
+    "per": {
+      "weekly": "pro Woche",
+      "twice_monthly": "2× im Monat",
+      "monthly": "pro Monat"
+    },
+    "frequency": {
+      "weekly": "1× pro Woche",
+      "twice_monthly": "2× im Monat",
+      "monthly": "1× im Monat"
+    },
+    "form": {
+      "createTitle": "Neues Sparziel",
+      "editTitle": "Sparziel bearbeiten",
+      "description": "Zielbetrag, Frist und wie oft du einzahlst.",
+      "name": "Name",
+      "namePlaceholder": "z. B. Auto, Reise, Notgroschen",
+      "nameRequired": "Name ist erforderlich.",
+      "targetAmount": "Zielbetrag",
+      "currency": "Währung",
+      "amountRequired": "Der Betrag muss größer als null sein.",
+      "frequency": "Einzahlungsrhythmus",
+      "targetDate": "Zieldatum",
+      "targetDateRequired": "Zieldatum ist erforderlich.",
+      "startDate": "Startdatum (optional)",
+      "periodsLeft_one": "{{count}} Einzahlung übrig",
+      "periodsLeft_other": "{{count}} Einzahlungen übrig"
+    },
+    "contribution": {
+      "title": "Einzahlungen",
+      "add": "Einzahlung hinzufügen",
+      "amount": "Betrag",
+      "date": "Datum",
+      "note": "Notiz (optional)",
+      "empty": "Noch keine Einzahlungen.",
+      "delete": "Einzahlung löschen",
+      "confirmDeleteTitle": "Einzahlung löschen?",
+      "confirmDeleteDescription": "Der Betrag wird vom Gesparten abgezogen."
+    },
+    "toast": {
+      "created": "Ziel erstellt",
+      "updated": "Ziel aktualisiert",
+      "deleted": "Ziel gelöscht",
+      "saveError": "Ziel konnte nicht gespeichert werden",
+      "deleteError": "Ziel konnte nicht gelöscht werden",
+      "contributionAdded": "Einzahlung erfasst",
+      "contributionDeleted": "Einzahlung gelöscht",
+      "contributionError": "Einzahlung konnte nicht aktualisiert werden",
+      "retry": "Bitte erneut versuchen."
     }
   }
 }

@@ -23,7 +23,7 @@
     "debts": "Debts",
     "rates": "Rates",
     "statistics": "Statistics",
-    "savings": "Savings",
+    "savingsGoals": "Savings goals",
     "calendar": "Calendar",
     "categories": "Categories",
     "categoryGroups": "Groups",
@@ -175,12 +175,6 @@
       "november": "November",
       "december": "December"
     }
-  },
-  "savings": {
-    "subtitle": "Your savings accounts and goals, separate from day-to-day spending.",
-    "newGoal": "New savings goal",
-    "totalLabel": "Total saved (USD)",
-    "empty": "No savings accounts yet. Create one to start tracking a goal."
   },
   "transactionsPage": {
     "title": "Transactions",
@@ -753,6 +747,78 @@
       "income": "Income",
       "expense": "Expense",
       "period": "Period: {{period}}"
+    }
+  },
+  "savingsGoals": {
+    "title": "Savings goals",
+    "subtitle": "Set how much you want to save and by when; we tell you how much to put aside each period.",
+    "newGoal": "New goal",
+    "showArchived": "Show archived",
+    "loadError": "Could not load goals",
+    "emptyTitle": "No savings goals",
+    "emptyDescription": "Create a goal to start saving with a plan.",
+    "notFound": "Goal not found.",
+    "back": "Back to goals",
+    "archive": "Archive",
+    "unarchive": "Unarchive",
+    "savedOf": "{{saved}} of {{target}}",
+    "nextContribution": "Next contribution: {{date}}",
+    "confirmDeleteTitle": "Delete goal?",
+    "confirmDeleteDescription": "\"{{name}}\" and all its contributions will be deleted. This cannot be undone.",
+    "status": {
+      "completed": "Completed",
+      "on_track": "On track",
+      "behind": "Behind",
+      "overdue": "Overdue"
+    },
+    "per": {
+      "weekly": "per week",
+      "twice_monthly": "twice a month",
+      "monthly": "per month"
+    },
+    "frequency": {
+      "weekly": "Once a week",
+      "twice_monthly": "Twice a month",
+      "monthly": "Once a month"
+    },
+    "form": {
+      "createTitle": "New savings goal",
+      "editTitle": "Edit savings goal",
+      "description": "Target amount, deadline and how often you will contribute.",
+      "name": "Name",
+      "namePlaceholder": "e.g. Car, trip, emergency fund",
+      "nameRequired": "Name is required.",
+      "targetAmount": "Target amount",
+      "currency": "Currency",
+      "amountRequired": "Amount must be greater than zero.",
+      "frequency": "Contribution frequency",
+      "targetDate": "Target date",
+      "targetDateRequired": "Target date is required.",
+      "startDate": "Start date (optional)",
+      "periodsLeft_one": "{{count}} contribution left",
+      "periodsLeft_other": "{{count}} contributions left"
+    },
+    "contribution": {
+      "title": "Contributions",
+      "add": "Add contribution",
+      "amount": "Amount",
+      "date": "Date",
+      "note": "Note (optional)",
+      "empty": "No contributions yet.",
+      "delete": "Delete contribution",
+      "confirmDeleteTitle": "Delete contribution?",
+      "confirmDeleteDescription": "The amount will be subtracted from the saved total."
+    },
+    "toast": {
+      "created": "Goal created",
+      "updated": "Goal updated",
+      "deleted": "Goal deleted",
+      "saveError": "Could not save the goal",
+      "deleteError": "Could not delete the goal",
+      "contributionAdded": "Contribution recorded",
+      "contributionDeleted": "Contribution deleted",
+      "contributionError": "Could not update the contribution",
+      "retry": "Please try again."
     }
   }
 }
