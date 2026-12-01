@@ -32,6 +32,7 @@ const CalendarView = lazy(() => import("./pages/CalendarView"));
 const Subscriptions = lazy(() => import("./pages/Subscriptions"));
 const Profile = lazy(() => import("./pages/Profile"));
 const NotFound = lazy(() => import("./pages/NotFound"));
+const Privacy = lazy(() => import("./pages/Privacy"));
 
 const queryClient = new QueryClient();
 
@@ -56,6 +57,7 @@ const App = () => (
                 <Route path="/forgot-password" element={<ForgotPassword />} />
                 <Route path="/reset-password" element={<ResetPassword />} />
                 <Route path="/telegram-login" element={<TelegramLogin />} />
+                <Route path="/privacidad" element={<Privacy />} />
                 <Route
                   element={
                     <RequireAuth>
