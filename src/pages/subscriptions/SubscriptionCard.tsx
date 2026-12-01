@@ -9,7 +9,7 @@ import { Switch } from "@/components/ui/switch";
 import { formatAmountWithCurrency } from "@/components/ConfirmPaymentModal";
 import type { RecurringTransaction } from "@/lib/types";
 import { cn } from "@/lib/utils";
-import { modeLabelKey } from "./types";
+import { frequencyLabelKey, modeLabelKey, statusLabelKey } from "./types";
 
 export function SubscriptionCard({ item, isToggling, onToggleActive, onPayNow, onEdit, onDelete }: {
   item: RecurringTransaction;
@@ -27,12 +27,12 @@ export function SubscriptionCard({ item, isToggling, onToggleActive, onPayNow, o
           <div className="min-w-0">
             <p className="truncate text-base font-semibold text-foreground">{item.description}</p>
             <p className="text-sm text-muted-foreground">
-              {t("subscriptions.nextPaymentFrequency", { date: item.next_date, frequency: item.frequency })}
+              {t("subscriptions.nextPaymentFrequency", { date: item.next_date, frequency: t(frequencyLabelKey(item.frequency)) })}
             </p>
           </div>
           <div className="flex items-center gap-2">
             <Badge variant={item.execution_mode === "manual" ? "destructive" : "secondary"}>{t(modeLabelKey(item.execution_mode))}</Badge>
-            <Badge variant={item.is_active ? "default" : "outline"}>{item.is_active ? t("subscriptions.active") : t("subscriptions.paused")}</Badge>
+            <Badge variant={item.is_active ? "default" : "outline"}>{t(statusLabelKey(item))}</Badge>
           </div>
         </div>
 

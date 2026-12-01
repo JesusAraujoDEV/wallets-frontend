@@ -5,6 +5,7 @@ export const FREQUENCY_OPTIONS = [
   { value: "weekly", labelKey: "subscriptions.frequencyWeekly" },
   { value: "monthly", labelKey: "subscriptions.frequencyMonthly" },
   { value: "yearly", labelKey: "subscriptions.frequencyYearly" },
+  { value: "once", labelKey: "subscriptions.frequencyOnce" },
 ] as const;
 
 export type CreateSubscriptionForm = {
